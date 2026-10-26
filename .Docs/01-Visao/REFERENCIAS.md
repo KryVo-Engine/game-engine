@@ -14,7 +14,7 @@ Projetos estudados para **aprender ideias**. Regra: não copiamos código; regis
 
 1. **Testes e CI desde cedo** — eles têm workflow "Build, test and Package". Nós já temos `npm test`; falta o workflow (Fase 7).
 2. **Instalador** — gerar instalador além do `.exe` solto (Fase 5/7).
-3. **Docs que mentem são piores que nenhuma** — a doc do Nexo ainda diz "RType" (resto de outro projeto). Nossos docs ficam em `docs/` e mudam junto com o código.
+3. **Docs que mentem são piores que nenhuma** — a doc do Nexo ainda diz "RType" (resto de outro projeto). Nossos docs ficam em `.Docs/` e mudam junto com o código.
 4. **Cuidado de escopo** — 96 issues abertas num projeto de 2.100 commits: engine geral é infinita. Mantemos o foco 2.5D.
 5. Não é referência para **2.5D/isométrico** nem para **ImGui**: nada disso aparece na documentação deles.
 

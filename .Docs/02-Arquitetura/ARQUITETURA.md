@@ -1,5 +1,8 @@
 # Arquitetura e organização
 
+> Este documento descreve a arquitetura **como está hoje**. Para **onde vamos** (módulos futuros, RHI, ECS híbrido, threads,
+> migração para motor próprio) veja **[02 — Arquitetura-alvo](02-ARQUITETURA-ALVO.md)**; decisões em [decisoes/](decisoes/) (ADRs).
+
 ## Mapa de pastas (para se achar rápido)
 
 ```
@@ -31,7 +34,7 @@ Engine/
 │  └─ PrimeiroJogo/        Scripts.cs, Exemplos.cs, Assets/ (Cenas · Sprites · Audio — o painel Projeto mostra esta pasta)
 │
 ├─ tests/KryVo.Tests/      testes automáticos (xunit)
-├─ docs/                   PLANO · ARQUITETURA · REFERENCIAS · ESTUDO-UNITY
+├─ .Docs/                  documentação em subpastas (01-Visao · 02-Arquitetura · 03-Sistemas · 04-Editor · 05-Producao · 06-Referencia)
 ├─ branding/               logo e folha de marca do KryVo
 ├─ prototypes/web/         protótipo antigo em JavaScript (referência, não é mais o caminho)
 ├─ artifacts/              (gerado) bin/obj de tudo — pode apagar

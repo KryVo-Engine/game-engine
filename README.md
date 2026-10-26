@@ -58,8 +58,10 @@ Menu **Arquivo**: *Exemplo 3D* (luz azul + lâmpada com bloom), *Exemplo 2D* (pl
 
 ## Onde está o quê
 
-**[docs/ARQUITETURA.md](docs/ARQUITETURA.md)** (pastas + regras) · **[docs/PLANO.md](docs/PLANO.md)** (fases e estado) ·
-**[docs/REFERENCIAS.md](docs/REFERENCIAS.md)** (engines estudadas) · `branding/` (logo).
+**📚 [.Docs/README.md](.Docs/README.md) — índice de toda a documentação** (visão, pesquisa dos jogos-alvo, arquitetura-alvo, renderização, mundo,
+física/IA, scripting, editor e **tipos de projeto 2D/3D**, assets, áudio/UI/input, publicação, qualidade, equipe, **[roadmap mestre passo a passo](.Docs/05-Producao/13-ROADMAP-MESTRE.md)**,
+caminho para o motor próprio, glossário, decisões (ADR) e fontes).
+Como está hoje: **[.Docs/02-Arquitetura/ARQUITETURA.md](.Docs/02-Arquitetura/ARQUITETURA.md)** · engines estudadas: **[.Docs/01-Visao/REFERENCIAS.md](.Docs/01-Visao/REFERENCIAS.md)** · `branding/` (logo).
 
 ## Estado
 

@@ -1,5 +1,8 @@
 # Plano de ação — KryVo 2.5D
 
+> ⚠️ **Documento histórico.** O plano vigente, completo e passo a passo é o **[Roadmap mestre](13-ROADMAP-MESTRE.md)**
+> (índice de toda a documentação em [README](../README.md)). Este arquivo fica só como registro do plano curto anterior.
+
 **Meta:** uma engine que você usa de verdade para fazer jogos **top-down e isométricos**, com pequenos elementos 3D,
 **boa iluminação e pós-processamento**, editor próprio e um fluxo de trabalho que aceita **código e também "sem código"**.
 O primeiro jogo é a prova de que a engine funciona.
@@ -8,7 +11,7 @@ O primeiro jogo é a prova de que a engine funciona.
 
 | | Estado |
 |---|---|
-| Estrutura profissional (src/ games/ tests/ docs/), `npm run dev/test/publish`, `KryVo.exe` | ✅ |
+| Estrutura profissional (src/ games/ tests/ .Docs/), `npm run dev/test/publish`, `KryVo.exe` | ✅ |
 | Editor: hierarquia (busca, tags, reparentar), inspetor automático por `[Campo]`, undo/redo, salvar/abrir, Play/Pausa/Passo | ✅ |
 | **Vistas Cena / Jogo / Cena + Jogo** (a vista de Jogo mostra a câmera do jogo, também sem Play) | ✅ |
 | Navegação: paleta de comandos (Ctrl+P), atalhos (F1), barra de status, gizmos, bússola de eixos | ✅ |
@@ -46,7 +49,7 @@ Princípio: **todo recurso novo nasce como componente com campos no Inspetor**; 
 ## 3. Linguagem de script
 
 Decisão atual: **C# (Roslyn + hot-reload)**. Uma linguagem própria só vale como a camada de **ações por dados** acima.
-A engine inteira é C# para scripts e editor serem a mesma linguagem; ver [REFERENCIAS.md](REFERENCIAS.md).
+A engine inteira é C# para scripts e editor serem a mesma linguagem; ver [REFERENCIAS.md](../01-Visao/REFERENCIAS.md).
 
 ## 4. Fases
 
@@ -76,4 +79,4 @@ A engine inteira é C# para scripts e editor serem a mesma linguagem; ver [REFER
 ## 6. Rotina de trabalho
 
 `npm run dev` enquanto edita · `npm test` antes de seguir · commits pequenos por funcionalidade ·
-um doc curto em `docs/` por decisão importante · cada fase fecha com uma captura (`npm run shot`).
+um doc curto em `.Docs/` por decisão importante · cada fase fecha com uma captura (`npm run shot`).
