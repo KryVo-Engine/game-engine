@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Núcleo: dados e regras puras (cena, componentes, serialização). NÃO depende de GPU nem de janela. -->
+  <PropertyGroup>
+    <RootNamespace>KryVo</RootNamespace>
+  </PropertyGroup>
+
+</Project>

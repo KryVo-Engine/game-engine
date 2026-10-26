@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="KryVo">
+  <title>KryVo</title>
+  <!-- Brasa sobre carvão (cores do editor) -->
+  <rect width="1000" height="1000" fill="#14161b"/>
+  <polygon points="150,130 350,130 350,330 696,130 850,130 850,300 504,500 850,700 850,870 696,870 350,670 350,870 150,870"
+           fill="none" stroke="#ff7a2f" stroke-width="56" stroke-linejoin="miter" stroke-miterlimit="10"/>
+</svg>

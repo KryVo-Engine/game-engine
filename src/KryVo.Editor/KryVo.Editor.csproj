@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- O app do editor (gera KryVo.exe). Junta Core + Render + o jogo aberto. -->
+  <ItemGroup>
+    <ProjectReference Include="..\KryVo.Core\KryVo.Core.csproj" />
+    <ProjectReference Include="..\KryVo.Render\KryVo.Render.csproj" />
+    <!-- TEMPORÁRIO: até o Scripting carregar os scripts do jogo em tempo de execução (Fase 2) -->
+    <ProjectReference Include="..\..\games\PrimeiroJogo\PrimeiroJogo.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Silk.NET.Input" Version="2.23.0" />
+    <PackageReference Include="Silk.NET.OpenGL.Extensions.ImGui" Version="2.23.0" />
+    <PackageReference Include="Silk.NET.Windowing" Version="2.23.0" />
+    <PackageReference Include="StbImageWriteSharp" Version="1.16.7" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>KryVo.Editor</RootNamespace>
+    <AssemblyName>KryVo</AssemblyName>
+  </PropertyGroup>
+
+</Project>

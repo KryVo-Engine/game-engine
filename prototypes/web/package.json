@@ -1,0 +1,10 @@
+{
+  "name": "forja-engine",
+  "version": "0.1.0",
+  "description": "Forja — engine 3D + editor pessoal (MVP de estudo)",
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

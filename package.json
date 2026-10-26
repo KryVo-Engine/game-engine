@@ -1,0 +1,15 @@
+{
+  "name": "kryvo-engine",
+  "version": "0.2.0",
+  "private": true,
+  "description": "KryVo — engine 2.5D (top-down/isométrica) com editor próprio e scripts em C#",
+  "scripts": {
+    "dev": "dotnet watch run --project src/KryVo.Editor --non-interactive",
+    "start": "dotnet run -c Release --project src/KryVo.Editor",
+    "build": "dotnet build KryVo.slnx -c Release --nologo",
+    "test": "dotnet test KryVo.slnx --nologo -v q",
+    "shot": "dotnet run --project src/KryVo.Editor -- --screenshot=artifacts/captura.png --sel",
+    "publish": "dotnet publish src/KryVo.Editor -c Release -r win-x64 --self-contained -p:PublishSingleFile=true -o dist",
+    "clean": "dotnet clean KryVo.slnx -v q --nologo && node -e \"require('fs').rmSync('artifacts',{recursive:true,force:true});require('fs').rmSync('dist',{recursive:true,force:true})\""
+  }
+}

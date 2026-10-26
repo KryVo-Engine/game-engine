@@ -1,0 +1,12 @@
+# build
+artifacts/
+dist/
+bin/
+obj/
+# IDE
+.vs/
+.idea/
+*.user
+imgui.ini
+# node
+node_modules/

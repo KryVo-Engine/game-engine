@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/games/">
+    <Project Path="games/PrimeiroJogo/PrimeiroJogo.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/KryVo.Core/KryVo.Core.csproj" />
+    <Project Path="src/KryVo.Editor/KryVo.Editor.csproj" />
+    <Project Path="src/KryVo.Render/KryVo.Render.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/KryVo.Tests/KryVo.Tests.csproj" />
+  </Folder>
+</Solution>

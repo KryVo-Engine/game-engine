@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Forja Engine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <header id="toolbar">
+      <span class="logo">FORJA</span>
+      <button id="btnUndo" title="Ctrl+Z">↶</button>
+      <button id="btnRedo" title="Ctrl+Y">↷</button>
+      <span class="sep"></span>
+      <button id="tMove" class="on" title="W">Mover</button>
+      <button id="tRot" title="E">Girar</button>
+      <button id="tScale" title="R">Escalar</button>
+      <span class="sep"></span>
+      <button id="btnPlay" class="play">▶ Play</button>
+      <span class="spacer"></span>
+      <button id="btnNew">Nova</button>
+      <button id="btnSample">Exemplo</button>
+      <button id="btnImport">Importar</button>
+      <button id="btnExport" title="Ctrl+S">Exportar</button>
+      <input id="fileImport" type="file" accept=".json" hidden>
+    </header>
+
+    <aside id="hierarchy">
+      <div class="ptitle">Hierarquia
+        <span class="menuwrap"><button id="btnAdd">＋</button>
+          <div id="addMenu" class="menu">
+            <button data-kind="cube">Cubo</button><button data-kind="sphere">Esfera</button>
+            <button data-kind="cylinder">Cilindro</button><button data-kind="plane">Plano</button>
+            <hr>
+            <button data-kind="sun">Luz Direcional</button><button data-kind="point">Luz Pontual</button>
+            <button data-kind="camera">Câmera</button><button data-kind="empty">Vazio</button>
+          </div>
+        </span>
+      </div>
+      <div id="tree"></div>
+    </aside>
+
+    <main id="viewport"><canvas id="gl"></canvas><div id="hud"></div></main>
+
+    <aside id="inspector"><div class="ptitle">Inspetor</div><div id="insp"></div></aside>
+
+    <footer id="console"><div class="ptitle">Console <button id="btnClear">limpar</button></div><div id="log"></div></footer>
+  </div>
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>

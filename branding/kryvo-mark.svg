@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" role="img" aria-label="KryVo">
+  <title>KryVo</title>
+  <!-- K em contorno; braços a 30° (ângulo da projeção isométrica). Branco sobre preto. -->
+  <rect width="1000" height="1000" fill="#0b0b0c"/>
+  <polygon points="150,130 350,130 350,330 696,130 850,130 850,300 504,500 850,700 850,870 696,870 350,670 350,870 150,870"
+           fill="none" stroke="#ffffff" stroke-width="56" stroke-linejoin="miter" stroke-miterlimit="10"/>
+</svg>

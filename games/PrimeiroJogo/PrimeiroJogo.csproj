@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Um jogo = scripts + cenas + assets. Depende só do Core (nunca do Render/Editor). -->
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\KryVo.Core\KryVo.Core.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- scripts do jogo enxergam a API da engine (Script, Campo, Input...) sem precisar de "using KryVo;" -->
+    <Using Include="KryVo" />
+    <Using Include="System.Numerics" />
+  </ItemGroup>
+
+  <PropertyGroup>
+    <RootNamespace>PrimeiroJogo</RootNamespace>
+  </PropertyGroup>
+
+</Project>

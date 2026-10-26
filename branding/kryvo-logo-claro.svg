@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 300" role="img" aria-label="KryVo Engine">
+  <title>KryVo Engine</title>
+  <!-- Versão horizontal para fundo CLARO (fundo transparente) -->
+  <g transform="translate(-30,-6) scale(0.251)">
+    <polygon points="150,130 350,130 350,330 696,130 850,130 850,300 504,500 850,700 850,870 696,870 350,670 350,870 150,870"
+             fill="none" stroke="#0b0b0c" stroke-width="56" stroke-linejoin="miter" stroke-miterlimit="10"/>
+  </g>
+  <g transform="translate(270,20)" fill="none" stroke="#0b0b0c" stroke-width="34" stroke-linejoin="miter" stroke-miterlimit="2">
+    <path d="M17 0 V200 M122 0 L17 105 L122 200"/>
+    <path transform="translate(170,0)" d="M17 70 V200 M17 135 Q17 70 90 70"/>
+    <path transform="translate(300,0)" d="M8 70 L67 200 M132 70 L42 250"/>
+    <path transform="translate(470,0)" d="M8 0 L70 200 L132 0"/>
+    <path transform="translate(650,0)" d="M70 87 L132 122 V148 L70 183 L8 148 V122 Z"/>
+  </g>
+  <text x="272" y="268" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="14" fill="#d9601a">ENGINE</text>
+</svg>
